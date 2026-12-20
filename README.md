@@ -737,7 +737,9 @@ Lets create a decorator called `@IsLongerThan`:
 2. Put it to use:
 
    ```typescript
-   import { IsLongerThan } from './IsLongerThan';
+   import { ValidationOptions } from 'class-validator';
+
+   // `IsLongerThan` is the custom decorator created in the previous step, defined in `./IsLongerThan.ts`.
 
    export class Post {
      title: string;
